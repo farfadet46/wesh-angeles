@@ -10,6 +10,75 @@ Les versions sont classées de la plus récente à la plus ancienne. L'ancienne 
 
 ---
 
+## 4.1.1 — 26/12/2026
+
+### Voyageurs du terminal
+- Les pas suivent la vitesse de marche : les pieds ne glissent plus. Les voyageurs ralentissent dans les virages, tournent en douceur et s'arrêtent sans à-coup devant vous.
+- Le bras tient vraiment la poignée : la valise, inclinée, roule derrière sur ses roulettes et se redresse à l'arrêt.
+- Nouvelles valises rigides : coque nervurée, coins renforcés, poignée télescopique, roulettes, étiquette, plusieurs couleurs.
+
+### Distributeurs
+- Distributeurs de boissons et de snacks remodelés : vitrine en retrait avec étagères et produits, néon, écran, clavier, monnayeur, lecteur de carte, trappe et fronton lumineux.
+- Distributeurs de billets remodelés : écran incliné, touches latérales, clavier avec cache, lecteur de carte, fente à billets, bandeau Crédit Pacifique.
+- Remplacés partout : dans la rue, à la banque, à l'hôpital et à l'aéroport.
+
+---
+
+## 4.1.0 — 26/12/2026
+
+### Terminal de l'aéroport visitable
+- La porte « Hall des départs », sous l'auvent du terminal, ouvre sur un vrai terminal de 64 × 44 m.
+- **Hall d'accueil** : comptoir d'information (prochains départs, plan du terminal, taxis, objets trouvés), six comptoirs d'enregistrement avec agents, tapis à bagages qui tourne, salle d'attente, grandes baies sur la ville.
+- **Tableaux des départs et des arrivées** qui suivent l'heure du jeu : vols, portes et statuts (embarquement, retardé…).
+- **Kiosque des Pistes** (journal, jeux à gratter) et **Wesh Rent** : on loue une voiture (60 à 900 $), livrée sur le parking devant le terminal.
+- **Contrôle de sûreté** : trois portiques et tunnels à rayons X. Le portique sonne si vous avez une arme sur vous.
+- **Zone d'embarquement** : couloir de boutiques (Wesh Duty Free, Souvenirs de l'île, Café L'Escale, Burger des Nuages), puis salle d'embarquement des portes A1 à A4 avec vue sur les pistes et les avions, distributeurs et toilettes.
+- Voyageurs qui marchent avec leur valise, passagers assis aux portes, annonces au micro.
+
+---
+
+## 4.0.1 — 26/12/2026
+
+### Scintillement des bâtiments
+- Les pièces visibles derrière les vitres ne grouillent plus : bords lissés, et détails fondus progressivement avec la distance.
+- Même traitement pour le grain des murs, de l'herbe, des trottoirs et du bitume.
+- Les fenêtres éclairées et les vitrines ne se battent plus avec la vitre placée juste derrière, même de loin.
+- Surfaces réellement confondues séparées : toits en dents de scie des entrepôts, barre rayée de la carrosserie.
+
+### Véhicules découverts
+- **Cabriolet** : plancher abaissé, conducteur assis dans la caisse et non dessus. Le pare-brise, qui penchait vers l'avant, est remis dans le bon sens et devient transparent. Sièges, tableau de bord, volant et capote refaits, mains sur le volant.
+- **Tout-terrain découvert** : mêmes corrections, caisse redessinée ; les pneus ne traversent plus les ailes.
+- **Buggy** : refait en châssis tubulaire, avec un baquet bas et un volant à portée de main.
+
+---
+
+## 4.0.0 — 26/12/2026
+
+Grosse étape : les modèles 3D sont refaits (personnages, véhicules, armes, ville, nature) et les commandes sont revues en profondeur. Les sauvegardes existantes restent valables et la carte n'a pas bougé (routes, bâtiments, portes et collisions identiques).
+
+### Modèles 3D
+- **Personnages entièrement remodelés** : visage (yeux, sourcils, nez, bouche, oreilles), mains avec doigts, vêtements avec cols, revers, ceintures, capuches, cravate, manches courtes et shorts, coiffures et barbes modelées, casquettes. La tête est articulée et les passants vous suivent du regard de près.
+- **Voitures à carrosserie galbée** : capot, ailes, vitrages courbes, phares, calandres, feux, plaques, rétroviseurs, joints de portes, poignées, échappements, peinture vernie. Jantes différentes selon le modèle.
+- **Fourgons, combi, bus, cabines de camions, motos, scooter, hélicoptère** resculptés ; coques de bateaux et engins agricoles adoucis.
+- **Armes** détaillées, tenues à deux mains.
+- **Ville** : pièces en perspective derrière les vitres (rideaux, stores, meubles, lumière le soir), dallage des trottoirs, grain des murs, bitume net avec fissures, maisons avec volets, gouttières, tuiles et porche.
+- **Nature** : arbres, sapins, palmiers, buissons et rochers refaits.
+- Au loin, véhicules et passants passent sur une version allégée.
+
+### Jouabilité
+- **Conduite** : les pneus ont une adhérence limitée ; la voiture glisse, se rattrape et dérape au frein à main. Suspension visible, direction plus progressive à haute vitesse. X : regarder derrière.
+- **Escalade** : Espace devant un muret, un banc ou un conteneur (jusqu'à 2,2 m) pour grimper dessus.
+- **Roulade** : clic droit + Espace en se déplaçant ; elle esquive 75 % des dégâts.
+- **Tir** : chargeurs (12 / 30 / 6) et rechargement (R), réticule qui s'ouvre avec le recul, marqueur de touche, tirs à la tête, arc rouge qui indique d'où viennent les coups.
+- **Manette** prise en charge, menus compris (commandes dans l'onglet « Manette » de l'écran titre).
+- **Mouvements plus fluides** : transitions entre les animations, inclinaison en virage, réception de saut, saut accepté juste avant de toucher le sol.
+- **Nouveaux réglages** (pause) : champ de vision, aide à la visée, axe vertical inversé. La définition baisse un peu d'elle-même si l'ordinateur peine longtemps.
+
+### Corrections
+- L'écran de pause se compacte et défile sur les petits écrans.
+
+---
+
 ## 3.17.4 — 24/11/2026
 
 ### Corrections
