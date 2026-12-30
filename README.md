@@ -1,5 +1,7 @@
 # Wesh Angeles — Journal des versions
 
+![capture d'écran e, jeu](./weshangeles2.png)
+
 Numérotation **MAJEUR.MINEUR.CORRECTIF** :
 - **MAJEUR** : grosse étape du jeu (nouvelle île, nouveaux actes de l'histoire…). Les deux autres repartent à 0.
 - **MINEUR** : nouvelle fonctionnalité ou nouveau contenu (lieu, activité, système).
